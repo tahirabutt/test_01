@@ -1,0 +1,27 @@
+#include<iostream>
+using namespace std;
+int main()
+{
+int P1,P2,V,hours,total_volume;
+cout<<"Enter the water rate in pipe 1:";
+cin>>P1;
+cout<<"Enter the water rate in pipe 2:";
+cin>>P2;
+cout<<"Enter the volume:";
+cin>> V;
+cout<<"Enter the hours:";
+cin>> hours
+int total_Water = (P1 + P2) * hour; 
+int percent = (total_Water * 100) / V;
+int overflow = total_Water - V;
+ if(total_volume<= volume)
+{
+
+cout<<"he pool is"<<(total_volume/volume)*100<<"%"<<"P1"<<(P1/V)*100<<"P2"<<(P2/V)*100;
+}
+else
+{
+cout<<"for"<< hours << hours the pool overflow with << total volume-volume*litres;
+}
+return 0 ;
+}
